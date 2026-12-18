@@ -1,0 +1,27 @@
+{
+  "adb_path": "",
+  "device_serial": "",
+  "bank_file": "data/bank.jsonl",
+  "records_dir": "records",
+  "winocr_ps1": "tools/winocr.ps1",
+  "keep_live_shots": 40,
+  "auto_answer_image": true,
+  "online": {
+    "enabled": true,
+    "providers": ["bing", "duckduckgo", "searxng"],
+    "searxng_url": "",
+    "timeout": 10,
+    "max_results": 5,
+    "auto_click": false,
+    "also_web": false,
+    "ai": {
+      "enabled": true,
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-chat",
+      "api_key_env": "QUIZ_AI_API_KEY",
+      "api_key": "",
+      "timeout": 30,
+      "temperature": 0
+    }
+  }
+}

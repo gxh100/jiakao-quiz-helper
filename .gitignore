@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# 本地配置（可能包含个人 adb 路径 / 设备序列号 / API Key）
+config.json
+
+# 做题记录与截图（个人数据）
+records/*
+!records/.gitkeep
+
+# 本地归档（原始题库、APK、旧日志、个人资料等）
+_archive/
+
+# 桌面快捷方式与临时文件
+*.lnk
+*.tmp
+.DS_Store
+Thumbs.db
